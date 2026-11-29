@@ -1,0 +1,10 @@
+{
+  "owner": {
+    "username": "YOUR_GITHUB_USERNAME",
+    "email": "ngotuanhung.0603@gmail.com"
+  },
+  "description": "Christmas wonderland site",
+  "records": {
+    "CNAME": "wonderlandchristmasver2.ngotuanhung-0603.workers.dev"
+  }
+}
